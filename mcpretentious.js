@@ -472,6 +472,7 @@ Supported keys: ${SUPPORTED_KEYS}`,
           backend: backend.getName(),
           sessionId: info.sessionId,
           windowId: info.windowId,
+          ...(info.title ? { title: info.title } : {}),
           dimensions: {
             columns: adjustDimensions ? info.dimensions.columns + 1 : info.dimensions.columns,
             rows: adjustDimensions ? info.dimensions.rows + 1 : info.dimensions.rows
